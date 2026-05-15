@@ -1,0 +1,23 @@
+# LLM / Embeddings
+ollama==0.4.7
+unstructured[md]==0.18.32
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-ollama==0.3.2
+
+# Vector Store
+chromadb==1.5.9
+
+# Embeddings
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0+cpu
+sentence-transformers==3.4.1
+
+# Interface
+streamlit==1.45.1
+
+# Utilitários
+python-dotenv==1.1.0
+
+# Testes
+pytest==8.3.5
